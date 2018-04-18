@@ -28,12 +28,12 @@ A Figura 1 mostra o fluxo de Aprendizado de Máquina para se chegar a um modelo 
 
 ## 3. Aquisição de Dados 
 
-Os dados de entrada usados, são do repositório Dota2 Games Results Data Set (https://archive.ics.uci.edu/ml/datasets/Dota2+Games+Results). Os dados são de jogos disputados num espaço de tempo de até 2 horas no dia 13 de agosto de 2016. Os dados foram coletados usando a API dota2ApiLoader.py (https://gist.github.com/da-steve101/1a7ae319448db431715bd75391a66e1b). 
+Os dados de entrada usados, são do repositório Dota2 Games Results Data Set (https://archive.ics.uci.edu/ml/datasets/Dota2+Games+Results). Os dados são de jogos disputados num espaço de tempo de até 2 horas no dia 13 de agosto de 2016. Os dados foram coletados usando a API dota2ApiLoader.py (https://gist.github.com/da-steve101/1a7ae319448db431715bd75391a66e1b).                 
 	Cada tupla de dados é um único jogo com os seguintes itens (em ordem do vetor):
 1. A equipe que venceu o jogo (1 para uma equipe e -1 para a outra equipe);
 2. ID do Cluster (Localização);
 3. Modo de jogo (All Pick, Single Draft, Captain’s Mode, Random Draft, Least Played, Limited Heroes, All Random);
-4. Tipo de J;
+4. Tipo de Jogo;
 5. A partir do quinto elemento será indicado o herói que um time escolheu, 1 se um time escolheu e -1 se o outro time escolheu. Cada posição a partir do quinto elemento da tupla se refere a um herói na ordem de seu ID seguindo o arquivo heroes.json (https://github.com/kronusme/dota2-api/blob/master/data/heroes.json). 
 
 ## 4. Modelagem dos dados
@@ -53,11 +53,11 @@ Todas informações a partir da coluna 2 do dataset, mas no caso foram utilizada
 ## 5. Métodos usados na solução
 
 *  KNN - k-Nearest Neighbor
-	É um algoritmo não paramétrico supervisionado para classificação e regressão. O KNN, é considerado um algoritmo de aprendizagem preguiçoso, ele consiste em encontrar ‘K’ exemplos rotulados mais próximos do exemplo não classificado, e com base no rótulo desse exemplo mais próximo é tomada a decisão relativa à classe do exemplo não rotulado (FERRERO, 2009).
+	É um algoritmo não paramétrico supervisionado para classificação e regressão. O KNN, é considerado um algoritmo de aprendizagem preguiçoso, ele consiste em encontrar ‘K’ exemplos rotulados mais próximos do exemplo não classificado, e com base no rótulo desse exemplo mais próximo é tomada a decisão relativa à classe do exemplo não rotulado (FERRERO, 2009).    
 	Três parâmetros devem ser determinados para execução do algoritmo:
-quais exemplos rotulados, exemplos de treinamento, devem ser lembrados;
-qual a medida que quantifica a similaridade dentre o exemplo não classificado e os exemplos de treinamento;
-quantos/quais vizinhos mais próximos devem ser considerados.        
+1. quais exemplos rotulados, exemplos de treinamento, devem ser lembrados;
+2. qual a medida que quantifica a similaridade dentre o exemplo não classificado e os exemplos de treinamento;
+3. quantos/quais vizinhos mais próximos devem ser considerados.        
 
 *  Naives Bayes       
 *  Random Forest                 
