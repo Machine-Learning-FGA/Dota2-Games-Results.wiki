@@ -8,6 +8,7 @@
 |Mateus Augusto Sousa|150062869|
 |Marcelo Martins de Oliveira|130143928|
 |Gabriel Silva|160028361|
+|Weyler Almeida Gomes|140053298|
 
 ## 1. Problema
 
@@ -60,9 +61,17 @@ Todas informações a partir da coluna 2 do dataset, mas no caso foram utilizada
 3. quantos/quais vizinhos mais próximos devem ser considerados.        
 
 *  Naives Bayes       
-*  Random Forest                 
+	É um algoritmo classificador probabilístico baseado no “Teorema de Bayes”. Se tornou popular na área de Aprendizado de Máquina para caracterizar textos baseado na frequência das palavras usadas. Por ser muito simples e rápido, possui um desempenho relativamente maior do que outros classificadores; e só necessita de um pequeno número de dados de teste para concluir classificações com uma boa precisão. O algoritmo de Naive Bayes consiste em encontrar a probabilidade de um evento A acontecer caso um evento B seja verdadeiro 'P(A|B)', multiplicando a  probabilidade do evento B acontecer caso A seja verdadeiro 'P(B|A)' pela probabilidade do evento A acontecer independentemente 'P(A)' dividido pela probabilidade do evento B acontecer 'P(B)'. A fórmula se apresenta da seguinte maneira:
+<p align="center">
+<img src="https://user-images.githubusercontent.com/21064965/38967302-c55a4570-435c-11e8-8d9b-4b092c09bb04.png" width="300">
+</p>
+
+*  Random Forest       
+          Random Forest é um algoritmo de aprendizado supervisionado que, como poder ser observado pelo seu nome, cria uma floresta e a torna aleatória. Ela constrói um conjunto de Decision Trees, na maioria das vezes treinadas com o método “bagging”. A ideia geral desse método é que uma combinação de modelos de aprendizagem aumenta o resultado geral.
+
 * Logistic regression                
-	
+	A regressão logística é um método estatístico para analisar um conjunto de dados no qual há uma ou mais variáveis ​​independentes que determinam um resultado. O resultado é medido com uma variável dicotômica (na qual existem apenas dois resultados possíveis). Na regressão logística, a variável dependente é binária ou dicotômica, isto é, contém apenas dados codificados como 1 (VERDADEIRO, sucesso, grávida, etc.) ou 0 (FALSO, falha, não-grávida, etc.). O objetivo da regressão logística é encontrar o melhor modelo (ainda biologicamente razoável) para descrever a relação entre a característica dicotômica de interesse (variável dependente = resposta ou variável de resultado) e um conjunto de variáveis ​​independentes (preditoras ou explicativas). 
+
 ## 6.Análise de Resultados das diversas soluções
 *mostrar e comparar resultados
 KNN
@@ -87,3 +96,7 @@ SCHNEIDER, Stefan, (2016). Feedless Data Science Application. [online] Disponív
 WANG, Kaixiang; SHANG, Wenqian, (2017). Outcome prediction of DOTA2 based on Naïve Bayes classifier. [online] Disponível em: https://ieeexplore.ieee.org/document/7960061/?reload=true
 
 WIDIN, Viktor; ADLER, Julien, (2017). On using Artificial Neural Network models to predict game outcomes in Dota 2. [online] Disponível em: https://pdfs.semanticscholar.org/796c/8a7a655f5bdeab7084baca2fa0b9a4f6a01e.pdf
+
+MedCalc, (2018). Logistic Regression. [online] Disponível em: https://www.medcalc.org/manual/logistic_regression.php
+
+Donges, Niklas. (2018). The Random Forest Algorithm. [online] Disponível em: https://towardsdatascience.com/the-random-forest-algorithm-d457d499ffcd
