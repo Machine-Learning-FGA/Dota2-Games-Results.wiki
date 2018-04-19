@@ -10,7 +10,7 @@
 |Gabriel Silva|160028361|
 |Weyler Almeida Gomes|140053298|
 |Samuel Borges|160054389|
-|- Eduardo Yoshida|160027225|
+|Eduardo Yoshida|160027225|
 
 ## 1. Problema
 
