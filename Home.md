@@ -24,7 +24,7 @@ Problemas de aprendizagem supervisionados são classificados em problemas de “
  
 
 ![Fluxo de trabalho de am](https://github.com/Machine-Learning-FGA/Dota2-Games-Results/blob/master/unnamed.png)    
-Figura 1 – Fluxo de Trabalho de AM - (BRINK; RICHARDS, 2013)
+Figura 1 – Fluxo de Trabalho de AM - (CORRÊIA DE LIMA, 2014)
 
 A Figura 1 mostra o fluxo de Aprendizado de Máquina para se chegar a um modelo satisfatório. Várias dessas etapas podem ser repetidas até que o modelo esteja refinado o suficiente.
 
@@ -102,3 +102,5 @@ WIDIN, Viktor; ADLER, Julien, (2017). On using Artificial Neural Network models 
 MedCalc, (2018). Logistic Regression. [online] Disponível em: https://www.medcalc.org/manual/logistic_regression.php
 
 Donges, Niklas. (2018). The Random Forest Algorithm. [online] Disponível em: https://towardsdatascience.com/the-random-forest-algorithm-d457d499ffcd
+
+CORRÊIA DE LIMA, Gustavo . Pesquisa e Desenvolvimento de um Método de Aprendizagem de Máquina com Aprendizado Incremental. 2014. 51 p. Trabalho de Conclusão de Curso (Engenharia de Software)- Faculdade UnB Gama, UnB, Brasília, DF, 2014. Disponível em: <https://fga.unb.br/articles/0000/7764/tcc_GustavoCorreiaDeLima.pdf>. Acesso em: 07 abr. 2018.
