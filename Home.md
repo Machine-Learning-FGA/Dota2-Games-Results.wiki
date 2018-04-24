@@ -75,11 +75,13 @@ Todas informações a partir da coluna 2 do dataset, mas no caso foram utilizada
 	A regressão logística é um método estatístico para analisar um conjunto de dados no qual há uma ou mais variáveis ​​independentes que determinam um resultado. O resultado é medido com uma variável dicotômica (na qual existem apenas dois resultados possíveis). Na regressão logística, a variável dependente é binária ou dicotômica, isto é, contém apenas dados codificados como 1 (VERDADEIRO, sucesso, grávida, etc.) ou 0 (FALSO, falha, não-grávida, etc.). O objetivo da regressão logística é encontrar o melhor modelo (ainda biologicamente razoável) para descrever a relação entre a característica dicotômica de interesse (variável dependente = resposta ou variável de resultado) e um conjunto de variáveis ​​independentes (preditoras ou explicativas). 
 
 ## 6.Análise de Resultados das diversas soluções
-*mostrar e comparar resultados
-KNN
-Naives Bayes
-Random Forest
-Logistic regression
+
+Utilizando do dataframe apenas anulando as 3 primeiras colunas de variáveis independentes o resultado foi o abaixo.
+
+![](https://i.imgur.com/8YlYrcg.png)
+
+Na tabela em que os dados foram tratados, o resultado foi o seguinte:
+![](https://i.imgur.com/nFTGGvD.png)
 
 ## 7.Optimizar Resultados
 
