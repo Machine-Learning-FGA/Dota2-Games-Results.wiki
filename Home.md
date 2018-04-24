@@ -81,11 +81,15 @@ Naives Bayes
 Random Forest
 Logistic regression
 
-## 7.Como melhorar os resultados
+## 7.Optimizar Resultados
+
+Notamos que poderíamos encontrar melhores resultados preditivos se tivéssemos um dataset mais robusto, em relação a dados mais relevantes no resultado da partida. 
+A exemplo disso, existe o dataset dota-2-maches, da Kaggle:
 	
-	*melhores resultados encontrados com mais variáveis relevantes para a decisão de um jogo
+https://www.kaggle.com/devinanzelmo/dota-2-matches
 
 ## 8. Referências
+
 FERRERO, Carlos Andres. Algoritmo kNN para previsão de dados temporais: funções de previsão e critérios de seleção de vizinhos próximos aplicados a variáveis ambientais em limnologia. 2009. Dissertação (Mestrado em Ciências de Computação e Matemática Computacional) - Instituto de Ciências Matemáticas e de Computação, Universidade de São Paulo, São Carlos, 2009. doi:10.11606/D.55.2009.tde-19052009-135128. Acesso em: 2018-04-10.
 
 Medium. (2018). Aprendizagem de Máquina: Supervisionada ou Não Supervisionada?. [online] Disponível em: https://medium.com/opensanca/aprendizagem-de-maquina-supervisionada-ou-n%C3%A3o-supervisionada-7d01f78cd80a [Acessado 14 Abr. 2018].
